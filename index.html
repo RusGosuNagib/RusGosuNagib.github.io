@@ -1,414 +1,650 @@
-<!DOCTYPE HTML>
-<html lang="ru">
+<!DOCTYPE html>
+<html lang="ru" data-lang="ru">
 <head>
-    <title>Роман Воробьев - Фулстек разработчик</title>
-    <meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no"/>
-    <meta name="description" content="Роман Воробьев — фулстек разработчик с 10+ летним опытом. JavaScript, PHP, Node.js, Angular, React. Создаю надежные веб-приложения и адаптивные интерфейсы."/>
-    <meta property="og:title" content="Роман Воробьев - Фулстек разработчик"/>
-    <meta property="og:description" content="Фулстек разработчик с 10+ летним опытом создания веб-приложений и цифровых продуктов."/>
-    <meta property="og:type" content="website"/>
-    <meta property="og:image" content="assets/images/header.jpg"/>
-    <meta property="og:url" content="https://rusgosu.github.io/"/>
-    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico"/>
-    <link rel="preload" href="assets/css/main.css" as="style"/>
-    <link rel="preload" href="assets/js/jquery.min.js" as="script"/>
-    <link rel="stylesheet" href="assets/css/main.css"/>
-    <link rel="stylesheet" href="assets/css/custom.css"/>
-    <noscript>
-        <link rel="stylesheet" href="assets/css/noscript.css"/>
-    </noscript>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <script>
+    /* До отрисовки: класс js + сохранённый язык (без мигания) */
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      try {
+        if (localStorage.getItem('rv-lang') === 'en') {
+          r.dataset.lang = 'en';
+          r.lang = 'en';
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Роман Воробьев — фулстек-разработчик</title>
+  <meta name="description" content="Роман Воробьев — фулстек-разработчик с 10+ годами опыта. JavaScript, TypeScript, PHP, Node.js, Vue, React, Angular. Корпоративные системы, CRM и веб-приложения.">
+  <meta name="author" content="Роман Воробьев">
+  <meta name="theme-color" content="#06070c">
+
+  <link rel="canonical" href="https://rusgosunagib.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Роман Воробьев">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Роман Воробьев — фулстек-разработчик">
+  <meta property="og:description" content="10+ лет в разработке. Собираю веб-продукты целиком: от схемы данных и API до интерфейса.">
+  <meta property="og:url" content="https://rusgosunagib.github.io/">
+  <meta property="og:image" content="https://rusgosunagib.github.io/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Роман Воробьев — фулстек-разработчик">
+  <meta name="twitter:description" content="10+ лет в разработке. Веб-продукты целиком: от схемы данных и API до интерфейса.">
+  <meta name="twitter:image" content="https://rusgosunagib.github.io/assets/img/og.png">
+
+  <link rel="preload" href="assets/fonts/manrope-400-800-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-400-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/unbounded-500-800-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Роман Воробьев",
+    "alternateName": "Roman Vorobiev",
+    "jobTitle": "Фулстек-разработчик",
+    "url": "https://rusgosunagib.github.io/",
+    "email": "mailto:gtWorobei@yandex.ru",
+    "address": { "@type": "PostalAddress", "addressLocality": "Череповец", "addressCountry": "RU" },
+    "knowsAbout": ["JavaScript", "TypeScript", "PHP", "Node.js", "Vue", "React", "Angular", "PostgreSQL"],
+    "sameAs": [
+      "https://github.com/RusGosuNagib",
+      "https://career.habr.com/roman-vorobiev"
+    ]
+  }
+  </script>
 </head>
-<body class="homepage is-preload">
-<div id="page-wrapper">
+<body>
+<a class="skip" href="#main"><span class="ru">Перейти к содержанию</span><span class="en">Skip to content</span></a>
 
-    <div id="header">
+<header class="topbar" id="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="#top">
+      <span class="brand__mark" aria-hidden="true">RV</span>
+      <span class="brand__text ru">Роман Воробьев</span>
+      <span class="brand__text en">Roman Vorobiev</span>
+    </a>
 
-        <div class="inner">
-            <header>
-                <h1><a href="index.html" id="logo">Роман Воробьев</a></h1>
-                <hr/>
-                <p>Фулстек разработчик</p>
-                <p>Создаю надежные веб-приложения и адаптивные интерфейсы</p>
-            </header>
-            <footer>
-                <a href="#about" class="scrolly arrow-down">
-                    <div class="arrow-wrapper">
-                        <div class="arrow-down-icon"></div>
-                    </div>
-                </a>
-            </footer>
+    <nav class="nav" id="nav" aria-label="Основная навигация" data-aria-ru="Основная навигация" data-aria-en="Main navigation">
+      <a href="#about"><span class="ru">Обо мне</span><span class="en">About</span></a>
+      <a href="#experience"><span class="ru">Опыт</span><span class="en">Experience</span></a>
+      <a href="#projects"><span class="ru">Проекты</span><span class="en">Projects</span></a>
+      <a href="#skills"><span class="ru">Навыки</span><span class="en">Skills</span></a>
+      <a href="#contact"><span class="ru">Контакты</span><span class="en">Contact</span></a>
+    </nav>
+
+    <div class="topbar__actions">
+      <div class="lang" role="group" aria-label="Язык / Language">
+        <button type="button" data-lang-set="ru" aria-pressed="true">RU</button>
+        <button type="button" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--primary btn--sm" href="mailto:gtWorobei@yandex.ru?subject=Hello">
+        <span class="ru">Написать</span><span class="en">Get in touch</span>
+      </a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="top">
+    <div class="shell hero__inner">
+      <p class="eyebrow">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="ru">Открыт к предложениям</span>
+        <span class="en">Open to opportunities</span>
+      </p>
+
+      <h1 class="hero__title">
+        <span class="ru">Роман <span class="accent">Воробьев</span></span>
+        <span class="en">Roman <span class="accent">Vorobiev</span></span>
+      </h1>
+
+      <p class="hero__role">
+        <span class="ru">Фулстек-разработчик</span>
+        <span class="en">Full-stack developer</span>
+      </p>
+
+      <p class="hero__lead">
+        <span class="ru">Собираю веб-продукты целиком — от схемы данных и API до интерфейса, которым удобно пользоваться каждый день.</span>
+        <span class="en">I build web products end to end — from the data model and API to an interface people actually enjoy using.</span>
+      </p>
+
+      <p class="hero__sub">
+        <span class="ru">Сейчас — PowBee CRM для фармкомпаний. Раньше — Siemens XHQ, крипто-платформы и мобильные приложения.</span>
+        <span class="en">Currently PowBee CRM for pharma companies. Before that — Siemens XHQ, crypto platforms and mobile apps.</span>
+      </p>
+
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="mailto:gtWorobei@yandex.ru?subject=Hello">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+          <span class="ru">Написать мне</span><span class="en">Email me</span>
+        </a>
+        <a class="btn btn--ghost" href="assets/resume-roman-vorobiev.docx" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
+          <span class="ru">Резюме</span><span class="en">Résumé</span>
+        </a>
+        <a class="btn btn--ghost" href="https://github.com/RusGosuNagib" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.57 2.34 1.12 2.91.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.34 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+          GitHub
+        </a>
+      </div>
+
+      <dl class="stats">
+        <div class="stat">
+          <dt class="stat__value">10+</dt>
+          <dd class="stat__label"><span class="ru">лет в разработке</span><span class="en">years in software</span></dd>
         </div>
+        <div class="stat">
+          <dt class="stat__value">6</dt>
+          <dd class="stat__label"><span class="ru">компаний</span><span class="en">companies</span></dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__value">9</dt>
+          <dd class="stat__label"><span class="ru">проектов в портфолио</span><span class="en">projects in portfolio</span></dd>
+        </div>
+        <div class="stat">
+          <dt class="stat__value">Full-stack</dt>
+          <dd class="stat__label"><span class="ru">JS · PHP · Node.js</span><span class="en">JS · PHP · Node.js</span></dd>
+        </div>
+      </dl>
+    </div>
+  </section>
 
-        <nav id="nav" class="transparent">
+  <!-- ==================== ТИКЕР ==================== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>JavaScript</span><span>TypeScript</span><span>Vue</span><span>React</span><span>Angular</span><span>Svelte</span><span>Node.js</span><span>PHP</span><span>Laravel</span><span>PostgreSQL</span><span>Python</span><span>React Native</span>
+      <span>JavaScript</span><span>TypeScript</span><span>Vue</span><span>React</span><span>Angular</span><span>Svelte</span><span>Node.js</span><span>PHP</span><span>Laravel</span><span>PostgreSQL</span><span>Python</span><span>React Native</span>
+    </div>
+  </div>
+
+  <!-- ==================== ОБО МНЕ ==================== -->
+  <section class="section" id="about">
+    <div class="shell section__grid">
+      <div class="section__aside reveal">
+        <span class="section__index">01 /</span>
+        <h2 class="section__title"><span class="ru">Обо мне</span><span class="en">About</span></h2>
+        <p class="section__sub">
+          <span class="ru">Кто я и чем занимаюсь</span>
+          <span class="en">Who I am and what I do</span>
+        </p>
+      </div>
+
+      <div class="section__body reveal">
+        <p class="about-lead">
+          <span class="ru">Больше 10 лет делаю веб-продукты: начинал с лендингов и интернет-магазинов, сейчас — сложные корпоративные системы.</span>
+          <span class="en">I have been building web products for over 10 years: started with landing pages and online stores, now working on complex enterprise systems.</span>
+        </p>
+
+        <p>
+          <span class="ru">Сейчас работаю в ООО «ПАУЭРБИ» над <strong>PowBee CRM</strong> — адаптивной экосистемой для фармкомпаний. Отвечаю за модуль мероприятий: бюджеты, участники и лекторы, документы, автоматическую генерацию отчётов, интеграции и аналитику.</span>
+          <span class="en">I currently work at PowerBee on <strong>PowBee CRM</strong>, an adaptive ecosystem for pharma companies. I own the events module: budgets, participants and speakers, documents, automatic report generation, integrations and analytics.</span>
+        </p>
+
+        <p>
+          <span class="ru">До этого — фронтенд <strong>Siemens XHQ</strong> в «Северотеке», аналитические платформы и криптобиржи в RedFlag. Люблю, когда система остаётся понятной, пока растёт, а интерфейс не приходится объяснять.</span>
+          <span class="en">Before that I worked on the <strong>Siemens XHQ</strong> frontend at Severotek, and on analytics platforms and crypto exchanges at RedFlag. I like systems that stay understandable as they grow — and interfaces that need no explanation.</span>
+        </p>
+
+        <dl class="facts">
+          <div class="fact">
+            <dt><span class="ru">Локация</span><span class="en">Location</span></dt>
+            <dd><span class="ru">Россия, Череповец</span><span class="en">Cherepovets, Russia</span></dd>
+          </div>
+          <div class="fact">
+            <dt><span class="ru">Формат</span><span class="en">Work mode</span></dt>
+            <dd><span class="ru">Удалённо, полная занятость</span><span class="en">Remote, full-time</span></dd>
+          </div>
+          <div class="fact">
+            <dt><span class="ru">Опыт</span><span class="en">Experience</span></dt>
+            <dd><span class="ru">С 2015 года · 10+ лет</span><span class="en">Since 2015 · 10+ years</span></dd>
+          </div>
+          <div class="fact">
+            <dt><span class="ru">Стек</span><span class="en">Stack</span></dt>
+            <dd>JavaScript / TypeScript, PHP, Node.js, Vue, React, Angular, PostgreSQL</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ОПЫТ ==================== -->
+  <section class="section" id="experience">
+    <div class="shell section__grid">
+      <div class="section__aside reveal">
+        <span class="section__index">02 /</span>
+        <h2 class="section__title"><span class="ru">Опыт</span><span class="en">Experience</span></h2>
+        <p class="section__sub">
+          <span class="ru">Компании и проекты, 2015 — сейчас</span>
+          <span class="en">Companies and projects, 2015 — now</span>
+        </p>
+      </div>
+
+      <div class="section__body">
+        <ol class="timeline">
+
+          <li class="tl reveal">
+            <div class="tl__meta">
+              <span class="tl__period">2024 — <span class="ru">сейчас</span><span class="en">now</span></span>
+              <span class="tl__place"><span class="ru">Москва · удалённо</span><span class="en">Moscow · remote</span></span>
+            </div>
+            <div class="tl__content">
+              <div class="tl__head">
+                <h3 class="tl__company">ПАУЭРБИ</h3>
+                <span class="tl__role"><span class="ru">фулстек</span><span class="en">full-stack</span></span>
+              </div>
+              <p class="tl__desc">
+                <span class="ru">Разрабатываю PowBee CRM — экосистему для фармкомпаний: CRM, BI-аналитика, омниканальный маркетинг, CLM-презентации, управление визитами и территорией, мероприятия. Модуль мероприятий: бюджеты, списки участников и лекторов, документы, автоматические отчёты, интеграции.</span>
+                <span class="en">Building PowBee CRM, an ecosystem for pharma companies: CRM, BI analytics, omnichannel marketing, CLM presentations, visit and territory management, events. The events module covers budgets, participant and speaker lists, documents, automatic reports and integrations.</span>
+              </p>
+              <ul class="tags"><li>PHP</li><li>Laravel</li><li>Vue</li><li>PostgreSQL</li></ul>
+            </div>
+          </li>
+
+          <li class="tl reveal">
+            <div class="tl__meta">
+              <span class="tl__period">2023</span>
+              <span class="tl__place"><span class="ru">США · удалённо</span><span class="en">USA · remote</span></span>
+            </div>
+            <div class="tl__content">
+              <div class="tl__head">
+                <h3 class="tl__company">Paciolan</h3>
+                <span class="tl__role"><span class="ru">разработчик</span><span class="en">developer</span></span>
+              </div>
+              <p class="tl__desc">
+                <span class="ru">Разработка и поддержка решений для продажи билетов, фандрайзинга и аналитики в спортивной индустрии. Работа в международной команде над крупными проектами для спортивных организаций.</span>
+                <span class="en">Development and support of ticketing, fundraising and analytics products for the sports industry. Worked in an international team on large projects for sports organisations.</span>
+              </p>
+              <ul class="tags"><li>JavaScript</li><li>Angular</li><li>C#</li></ul>
+            </div>
+          </li>
+
+          <li class="tl reveal">
+            <div class="tl__meta">
+              <span class="tl__period">2020 — 2024</span>
+              <span class="tl__place"><span class="ru">Череповец · гибрид</span><span class="en">Cherepovets · hybrid</span></span>
+            </div>
+            <div class="tl__content">
+              <div class="tl__head">
+                <h3 class="tl__company">Северотек</h3>
+                <span class="tl__role"><span class="ru">фронтенд</span><span class="en">frontend</span></span>
+              </div>
+              <p class="tl__desc">
+                <span class="ru">Клиентская часть Siemens XHQ — промышленной BI-платформы оперативной аналитики для предприятий. Real-time визуализация, drill-down до уровня датчиков, сменные отчёты, batch-аналитика.</span>
+                <span class="en">Client side of Siemens XHQ, an industrial operations-intelligence BI platform. Real-time visualisation, drill-down to sensor level, shift reports and batch analytics.</span>
+              </p>
+              <ul class="tags"><li>JavaScript</li><li>ООП</li><li>High-load</li></ul>
+            </div>
+          </li>
+
+          <li class="tl reveal">
+            <div class="tl__meta">
+              <span class="tl__period">2016 — 2020</span>
+              <span class="tl__place"><span class="ru">Череповец</span><span class="en">Cherepovets</span></span>
+            </div>
+            <div class="tl__content">
+              <div class="tl__head">
+                <h3 class="tl__company">RedFlag</h3>
+                <span class="tl__role"><span class="ru">фулстек</span><span class="en">full-stack</span></span>
+              </div>
+              <p class="tl__desc">
+                <span class="ru">Платформа аналитики для криптотрейдинга (Yii2, Node.js), криптобиржа (C++), CPA-сети (Yii2, CodeIgniter), мобильное приложение для биржи (React Native, C#), медиапорталы и онлайн-конфигуратор фудтраков (Svelte, AdonisJS).</span>
+                <span class="en">Crypto trading analytics platform (Yii2, Node.js), crypto exchange (C++), CPA networks (Yii2, CodeIgniter), exchange mobile app (React Native, C#), media portals and an online food-truck configurator (Svelte, AdonisJS).</span>
+              </p>
+              <ul class="tags"><li>PHP</li><li>Yii2</li><li>Node.js</li><li>C++</li><li>React Native</li></ul>
+            </div>
+          </li>
+
+          <li class="tl reveal">
+            <div class="tl__meta">
+              <span class="tl__period">2016</span>
+              <span class="tl__place"><span class="ru">Череповец</span><span class="en">Cherepovets</span></span>
+            </div>
+            <div class="tl__content">
+              <div class="tl__head">
+                <h3 class="tl__company">Onlinewebservice</h3>
+                <span class="tl__role"><span class="ru">программист</span><span class="en">developer</span></span>
+              </div>
+              <p class="tl__desc">
+                <span class="ru">Создание и разработка сайтов под управлением CMS «1С-Битрикс»: вёрстка, интеграции, доработка функциональности.</span>
+                <span class="en">Building websites on 1C-Bitrix: markup, integrations and feature development.</span>
+              </p>
+              <ul class="tags"><li>PHP</li><li>1С-Битрикс</li><li>JavaScript</li></ul>
+            </div>
+          </li>
+
+          <li class="tl reveal">
+            <div class="tl__meta">
+              <span class="tl__period">2015 — 2016</span>
+              <span class="tl__place"><span class="ru">Череповец</span><span class="en">Cherepovets</span></span>
+            </div>
+            <div class="tl__content">
+              <div class="tl__head">
+                <h3 class="tl__company"><span class="ru">Фриланс</span><span class="en">Freelance</span></h3>
+                <span class="tl__role"><span class="ru">программист</span><span class="en">developer</span></span>
+              </div>
+              <p class="tl__desc">
+                <span class="ru">Лендинги и интернет-магазины на WordPress и OpenCart, адаптивная вёрстка, доработки под задачи клиентов.</span>
+                <span class="en">Landing pages and online stores on WordPress and OpenCart, responsive markup and custom client work.</span>
+              </p>
+              <ul class="tags"><li>PHP</li><li>WordPress</li><li>OpenCart</li></ul>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ПРОЕКТЫ ==================== -->
+  <section class="section" id="projects">
+    <div class="shell">
+      <div class="projects__head reveal">
+        <div>
+          <span class="section__index">03 /</span>
+          <h2 class="section__title"><span class="ru">Проекты</span><span class="en">Projects</span></h2>
+          <p class="section__sub">
+            <span class="ru">Рабочие продукты и личные эксперименты</span>
+            <span class="en">Shipped products and personal experiments</span>
+          </p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="https://github.com/RusGosuNagib" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.57 2.34 1.12 2.91.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.34 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+          <span class="ru">Все репозитории</span><span class="en">All repositories</span>
+        </a>
+      </div>
+
+      <div class="grid-projects" id="projectsGrid">
+
+        <!-- PowBee -->
+        <article class="card reveal">
+          <a class="card__media card__media--contain" href="https://powbee.ru/" target="_blank" rel="noopener noreferrer" aria-label="PowBee CRM — powbee.ru">
+            <span class="card__badge card__badge--accent"><span class="ru">сейчас</span><span class="en">current</span></span>
+            <img src="assets/img/projects/powbee.webp" alt="PowBee CRM" width="619" height="618" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <h3 class="card__title"><a href="https://powbee.ru/" target="_blank" rel="noopener noreferrer">PowBee CRM</a></h3>
+            <p class="card__desc">
+              <span class="ru">Облачная CRM-экосистема для фармкомпаний: BI-аналитика, омниканальный маркетинг, CLM-презентации, управление визитами и территорией, сбор согласий и отчётность.</span>
+              <span class="en">Cloud CRM ecosystem for pharma companies: BI analytics, omnichannel marketing, CLM presentations, visit and territory management, consent collection and reporting.</span>
+            </p>
+            <div class="card__foot">
+              <div class="card__tags"><span>PHP</span><span>Laravel</span><span>Vue</span></div>
+              <a class="card__link" href="https://powbee.ru/" target="_blank" rel="noopener noreferrer"><span class="ru">Сайт</span><span class="en">Site</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Siemens XHQ -->
+        <article class="card reveal">
+          <a class="card__media" href="https://www.siemens.com/en-us/products/xhq/" target="_blank" rel="noopener noreferrer" aria-label="Siemens XHQ">
+            <img src="assets/img/projects/xhq.webp" alt="Siemens XHQ Operations Intelligence" width="1200" height="675" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <h3 class="card__title"><a href="https://www.siemens.com/en-us/products/xhq/" target="_blank" rel="noopener noreferrer">Siemens XHQ</a></h3>
+            <p class="card__desc">
+              <span class="ru">Клиентская часть XHQ Operations Intelligence — промышленной BI-платформы Siemens, которой пользуются 30%+ нефтеперерабатывающих заводов мира.</span>
+              <span class="en">Client side of XHQ Operations Intelligence, Siemens' industrial BI platform used by 30%+ of the world's refineries.</span>
+            </p>
+            <div class="card__foot">
+              <div class="card__tags"><span>JavaScript</span><span>BI</span><span>Enterprise</span></div>
+              <a class="card__link" href="https://www.siemens.com/en-us/products/xhq/" target="_blank" rel="noopener noreferrer"><span class="ru">Сайт</span><span class="en">Site</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- SSH Tunnel -->
+        <article class="card reveal">
+          <a class="card__media" href="https://github.com/RusGosuNagib/ssh-tunnel" target="_blank" rel="noopener noreferrer" aria-label="SSH Tunnel на GitHub">
+            <span class="card__badge">macOS</span>
+            <img src="assets/img/projects/ssh-tunnel.webp" alt="SSH Tunnel — приложение для macOS" width="1200" height="786" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <h3 class="card__title"><a href="https://github.com/RusGosuNagib/ssh-tunnel" target="_blank" rel="noopener noreferrer">SSH Tunnel</a></h3>
+            <p class="card__desc">
+              <span class="ru">Нативное macOS-приложение для управления SSH-туннелями. Живёт в menu bar, подключается в один клик, хранит несколько конфигураций и показывает статус.</span>
+              <span class="en">Native macOS app for managing SSH tunnels. Lives in the menu bar, connects in one click, keeps several configs and shows connection status.</span>
+            </p>
+            <div class="card__foot">
+              <div class="card__tags"><span>Swift</span><span>AppKit</span><span>Open source</span></div>
+              <a class="card__link" href="https://github.com/RusGosuNagib/ssh-tunnel" target="_blank" rel="noopener noreferrer">GitHub
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Крипто-платформа -->
+        <article class="card reveal">
+          <a class="card__media" href="assets/img/projects/pand.webp" target="_blank" rel="noopener" aria-label="Платформа для криптотрейдинга">
+            <img src="assets/img/projects/pand.webp" alt="Платформа для криптотрейдинга" width="1200" height="683" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <h3 class="card__title"><span class="ru">Платформа для криптотрейдинга</span><span class="en">Crypto trading platform</span></h3>
+            <p class="card__desc">
+              <span class="ru">Веб-платформа криптоэкосистемы: личный кабинет, синхронизация портфелей с 40+ биржами, социальный трейдинг, новостная лента и аналитика. Лендинг, регистрация, мультиязычность.</span>
+              <span class="en">Web platform for a crypto ecosystem: personal account, portfolio sync with 40+ exchanges, social trading, news feed and analytics. Landing, sign-up, multi-language.</span>
+            </p>
+            <div class="card__foot">
+              <div class="card__tags"><span>Yii2</span><span>Node.js</span><span>PostgreSQL</span></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- MT5 -->
+        <article class="card reveal">
+          <a class="card__media" href="assets/img/projects/mt5.webp" target="_blank" rel="noopener" aria-label="Крипто-шлюз для MetaTrader 5">
+            <img src="assets/img/projects/mt5.webp" alt="Крипто-шлюз для MetaTrader 5" width="1200" height="629" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <h3 class="card__title"><span class="ru">Крипто-шлюз для MetaTrader 5</span><span class="en">MetaTrader 5 crypto gateway</span></h3>
+            <p class="card__desc">
+              <span class="ru">Шлюз для торговли криптовалютами через MetaTrader 5: Binance, Kraken, KuCoin и другие биржи по API, поддержка торговых роботов на MQL и копи-трейдинга.</span>
+              <span class="en">Gateway for crypto trading through MetaTrader 5: Binance, Kraken, KuCoin and other exchanges via API, plus MQL trading robots and copy trading.</span>
+            </p>
+            <div class="card__foot">
+              <div class="card__tags"><span>C++</span><span>MT5 API</span><span>High-load</span></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Mobile -->
+        <article class="card reveal">
+          <a class="card__media" href="assets/img/projects/mt5app.webp" target="_blank" rel="noopener" aria-label="Мобильное приложение для криптоаналитики">
+            <img src="assets/img/projects/mt5app.webp" alt="Мобильное приложение для криптоаналитики" width="1200" height="793" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <h3 class="card__title"><span class="ru">Мобильная аналитика портфеля</span><span class="en">Mobile portfolio analytics</span></h3>
+            <p class="card__desc">
+              <span class="ru">Приложение для трейдеров: мониторинг и отслеживание прибыли/убытков криптопортфелей в одном месте, подключение бирж по API, автоматическая статистика и история торгов.</span>
+              <span class="en">App for traders: monitor and track crypto portfolio P&amp;L in one place, exchange connections via API, automatic stats and trade history.</span>
+            </p>
+            <div class="card__foot">
+              <div class="card__tags"><span>React Native</span><span>C#</span><span>iOS / Android</span></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CPA -->
+        <article class="card reveal is-hidden" data-more>
+          <a class="card__media" href="assets/img/projects/cpa.webp" target="_blank" rel="noopener" aria-label="CPA сети">
+            <img src="assets/img/projects/cpa.webp" alt="CPA сети" width="1200" height="830" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <h3 class="card__title"><span class="ru">Товарные CPA-сети</span><span class="en">Product CPA networks</span></h3>
+            <p class="card__desc">
+              <span class="ru">Управление офферами и потоками трафика, PostBack-интеграции с трекерами, система выплат и реферальная программа.</span>
+              <span class="en">Offer and traffic-flow management, PostBack integrations with trackers, payouts and a referral programme.</span>
+            </p>
+            <div class="card__foot">
+              <div class="card__tags"><span>Yii2</span><span>CodeIgniter</span><span>JavaScript</span></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Foodtruck -->
+        <article class="card reveal is-hidden" data-more>
+          <a class="card__media" href="https://www.edanakolesah.com/enk-8" target="_blank" rel="noopener noreferrer" aria-label="Онлайн-конфигуратор фудтраков">
+            <img src="assets/img/projects/edanakolesah.webp" alt="Онлайн-конфигуратор фудтраков" width="1200" height="771" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <h3 class="card__title"><a href="https://www.edanakolesah.com/enk-8" target="_blank" rel="noopener noreferrer"><span class="ru">Конфигуратор фудтраков</span><span class="en">Food-truck configurator</span></a></h3>
+            <p class="card__desc">
+              <span class="ru">Full-stack разработка онлайн-конфигуратора: проектирование, интерфейс, логика сборки и API.</span>
+              <span class="en">Full-stack development of an online configurator: design, interface, assembly logic and API.</span>
+            </p>
+            <div class="card__foot">
+              <div class="card__tags"><span>Svelte</span><span>AdonisJS</span></div>
+              <a class="card__link" href="https://www.edanakolesah.com/enk-8" target="_blank" rel="noopener noreferrer"><span class="ru">Сайт</span><span class="en">Site</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- XueBot -->
+        <article class="card reveal is-hidden" data-more>
+          <a class="card__media card__media--blur" href="https://github.com/RusGosuNagib/xuebot" target="_blank" rel="noopener noreferrer" aria-label="Х*еБот на GitHub">
+            <span class="card__badge card__badge--warn"><span class="ru">местами мат</span><span class="en">adult language</span></span>
+            <img src="assets/img/projects/xuebot.webp" alt="Х*еБот — Telegram-бот" width="1054" height="888" loading="lazy" decoding="async">
+          </a>
+          <div class="card__body">
+            <h3 class="card__title"><a href="https://github.com/RusGosuNagib/xuebot" target="_blank" rel="noopener noreferrer">Х*еБот</a></h3>
+            <p class="card__desc">
+              <span class="ru">Telegram-бот с морфологической трансформацией слов и генерацией случайных ответов. Сделан, чтобы разобраться с Telegram API и Python.</span>
+              <span class="en">Telegram bot that morphs words and generates random replies. Built to explore the Telegram API and Python.</span>
+            </p>
+            <div class="card__foot">
+              <div class="card__tags"><span>Python</span><span>Telegram API</span></div>
+              <a class="card__link" href="https://github.com/RusGosuNagib/xuebot" target="_blank" rel="noopener noreferrer">GitHub
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="projects__more" id="moreWrap">
+        <button class="btn btn--ghost" type="button" id="moreBtn" aria-expanded="false" aria-controls="projectsGrid">
+          <span class="ru">Показать ещё 3</span><span class="en">Show 3 more</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== НАВЫКИ ==================== -->
+  <section class="section" id="skills">
+    <div class="shell section__grid">
+      <div class="section__aside reveal">
+        <span class="section__index">04 /</span>
+        <h2 class="section__title"><span class="ru">Навыки</span><span class="en">Skills</span></h2>
+        <p class="section__sub">
+          <span class="ru">То, с чем работаю каждый день</span>
+          <span class="en">What I work with every day</span>
+        </p>
+      </div>
+
+      <div class="section__body">
+        <div class="skills reveal">
+          <div class="skill-group">
+            <h3>Frontend</h3>
             <ul>
-                <li><a href="#about" class="nav-link">Обо мне</a></li>
-                <li><a href="#experience" class="nav-link">Опыт работы</a></li>
-                <li><a href="#portfolio" class="nav-link">Примеры работ</a></li>
-                <li><a href="#contact" class="nav-link">Контакты</a></li>
+              <li>JavaScript</li><li>TypeScript</li><li>Vue</li><li>React</li><li>Angular</li><li>Svelte</li><li>React Native</li><li>HTML / CSS</li>
             </ul>
-        </nav>
-
+          </div>
+          <div class="skill-group">
+            <h3>Backend</h3>
+            <ul>
+              <li>PHP</li><li>Laravel</li><li>Yii2</li><li>Node.js</li><li>Python</li><li>C#</li><li>C++</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3><span class="ru">Данные</span><span class="en">Data</span></h3>
+            <ul>
+              <li>PostgreSQL</li><li>MySQL</li><li>SQL</li><li><span class="ru">Проектирование БД</span><span class="en">Database design</span></li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3><span class="ru">Инструменты</span><span class="en">Tools</span></h3>
+            <ul>
+              <li>Git</li><li>Linux</li><li>1С-Битрикс</li><li>WordPress</li><li>OpenCart</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <section id="about" class="wrapper full-height-section section-offset">
-        <div class="container special">
-            <header class="section-header">
-                <h2>Обо мне</h2>
-                <p>Познакомьтесь с моим опытом и навыками</p>
-            </header>
-            <div class="row">
-                <div class="col-12">
-                    <p>
-                        Привет! Я фулстек разработчик с более чем 10 летним опытом создания веб-приложений и цифровых
-                        продуктов, специализируюсь на разработке комплексных решений, сочетающих серверную часть
-                        приложений с пользовательским интерфейсом.
-                    </p>
-                    <p>
-                        В настоящее время работаю программистом в ООО "ПАУЭРБИ", где занимаюсь разработкой уникальной
-                        адаптивной CRM-экосистемы PowerBee. Отвечаю за модуль мероприятий - сложную систему, которая
-                        охватывает планирование, ведение документации, подтверждение участия и автоматическую генерацию
-                        отчетов. Ранее работал фронтенд разработчиком в ООО "СЕВЕРОТЕК", где занимался разработкой клиентской
-                        части программного обеспечения Siemens XHQ. Также участвовал в создании аналитических платформ
-                        и мобильного приложения для торговли криптовалютами. Увлечен планированием и постоянным
-                        совершенствованием навыков для создания надежных, удобных в использовании приложений.
-                    </p>
+  <!-- ==================== КОНТАКТЫ ==================== -->
+  <section class="section contact" id="contact">
+    <div class="shell">
+      <div class="contact__panel reveal">
+        <div class="contact__inner">
+          <span class="section__index">05 / <span class="ru">Контакты</span><span class="en">Contact</span></span>
+          <h2 class="contact__title">
+            <span class="ru">Давайте поговорим</span>
+            <span class="en">Let's talk</span>
+          </h2>
+          <p class="contact__text">
+            <span class="ru">Открыт к предложениям о работе и интересным проектам. Обычно отвечаю в течение дня.</span>
+            <span class="en">Open to job offers and interesting projects. I usually reply within a day.</span>
+          </p>
 
-                    <p style="margin-top: 1.5rem;">
-                        <a href="roman-vorobiev (1).docx" class="button" download>📄 Скачать резюме</a>
-                    </p>
+          <div class="contact__email">
+            <a class="contact__mail" href="mailto:gtWorobei@yandex.ru">gtWorobei@yandex.ru</a>
+            <button class="copy" type="button" id="copyMail" data-mail="gtWorobei@yandex.ru">
+              <span class="ru">Скопировать</span><span class="en">Copy</span>
+            </button>
+          </div>
 
-                    <h3>Профессиональные навыки</h3>
-                    <div class="skills-cloud">
-                        <span class="skill-tag skill-xl">JavaScript</span>
-                        <span class="skill-tag skill-lg">Node.js</span>
-                        <span class="skill-tag skill-xl">PHP</span>
-                        <span class="skill-tag skill-md">Yii framework</span>
-                        <span class="skill-tag skill-sm">SQL</span>
-                        <span class="skill-tag skill-md">PostgreSQL</span>
-                        <span class="skill-tag skill-sm">Git</span>
-                        <span class="skill-tag skill-sm">MySQL</span>
-                        <span class="skill-tag skill-md">Angular</span>
-                        <span class="skill-tag skill-md">TypeScript</span>
-                        <span class="skill-tag skill-sm">ООП</span>
-                        <span class="skill-tag skill-sm">Паттерны проектирования</span>
-                        <span class="skill-tag skill-lg">Высоконагруженные системы</span>
-                        <span class="skill-tag skill-sm">C#</span>
-                        <span class="skill-tag skill-md">React Native</span>
-                        <span class="skill-tag skill-md">React</span>
-                        <span class="skill-tag skill-sm">Svelte.js</span>
-                        <span class="skill-tag skill-sm">CMS «1С-Битрикс»</span>
-                        <span class="skill-tag skill-sm">WordPress</span>
-                        <span class="skill-tag skill-sm">Opencart</span>
-                        <span class="skill-tag skill-sm">C++</span>
-                        <span class="skill-tag skill-sm">CodeIgniter</span>
-                        <span class="skill-tag skill-sm">AdonisJS</span>
-                        <span class="skill-tag skill-sm">Easyii</span>
-                        <span class="skill-tag skill-md">Python</span>
-                        <span class="skill-tag skill-sm">python-telegram-bot</span>
-                        <span class="skill-tag skill-sm">MT5 API</span>
-                    </div>
-                </div>
-            </div>
+          <div class="social">
+            <a href="https://github.com/RusGosuNagib" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.21-3.37-1.21-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.57 2.34 1.12 2.91.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.34 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+              GitHub
+            </a>
+            <a href="https://career.habr.com/roman-vorobiev" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 12h18"/></svg>
+              <span class="ru">Хабр Карьера</span><span class="en">Habr Career</span>
+            </a>
+            <a href="assets/resume-roman-vorobiev.docx" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+              <span class="ru">Резюме (DOCX)</span><span class="en">Résumé (DOCX)</span>
+            </a>
+          </div>
         </div>
-    </section>
-
-    <section id="experience"
-             class="wrapper style1 parallax-transition parallax-active full-height-section section-offset">
-        <div class="container special">
-            <header class="section-header no-border">
-                <h2>Мой профессиональный путь</h2>
-                <p>Опыт работы в различных компаниях и проектах</p>
-            </header>
-            <div class="row">
-                <div class="timeline-container">
-                    <div class="timeline">
-
-                        <div class="timeline-item">
-                            <div class="timeline-marker"></div>
-                            <div class="timeline-content experience-card">
-                                <div class="timeline-period">Март 2024 — По настоящее время</div>
-                                <h3>ООО "ПАУЭРБИ"</h3>
-                                <p><strong>📍</strong> Россия, Москва, удаленно</p>
-                                <p>Разработка PowBee CRM — адаптивной экосистемы для фармкомпаний, объединяющей
-                                    CRM, BI-платформу, омниканальный маркетинг, CLM-презентации,
-                                    управление территорией и мероприятиями, аналитику и удалённые визиты.
-                                    Среди задач — модуль мероприятий (бюджеты, списки участников, лекторы),
-                                    коммуникационные кампании, интеграции с внешними системами, аналитика
-                                    и многое другое. PHP (Laravel), Vue.</p>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-marker"></div>
-                            <div class="timeline-content experience-card">
-                                <div class="timeline-period">Июль 2023 — Октябрь 2023</div>
-                                <h3>Paciolan</h3>
-                                <p><strong>📍</strong> США, Ирвайн, удаленно</p>
-                                <p>Разработка и поддержка программных решений для продажи билетов, сбора средств и
-                                    аналитики в спортивной индустрии. Работа в международной команде над
-                                    крупными проектами для спортивных организаций.</p>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-marker"></div>
-                            <div class="timeline-content experience-card">
-                                <div class="timeline-period">Март 2020 — Июнь 2024</div>
-                                <h3>Северотек</h3>
-                                <p><strong>📍</strong> Россия, Череповец, гибрид</p>
-                                <p>Разработка и поддержка клиентской части программного обеспечения Siemens XHQ.
-                                    Компания специализируется на разработке информационных систем оперативной аналитики
-                                    для промышленных предприятий.</p>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-marker"></div>
-                            <div class="timeline-content experience-card">
-                                <div class="timeline-period">Июнь 2016 — Март 2020</div>
-                                <h3>RedFlag</h3>
-                                <p><strong>📍</strong> Россия, Череповец</p>
-                                <p>Участие в разработке платформы с уникальными аналитическими решениями для торговли
-                                    криптовалютами (yii2, node), крипто-биржи (C++), CPA сетей (yii2, codeigniter, js),
-                                    мобильного приложения для для торговли криптовалютами (c#, react native),
-                                    медиа-порталов (yii2, easyii) и онлайн-конфигуратора фудтраков (svelte, adonisjs).</p>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-marker"></div>
-                            <div class="timeline-content experience-card">
-                                <div class="timeline-period">Апрель 2016 — Июль 2016</div>
-                                <h3>Onlinewebservice</h3>
-                                <p><strong>📍</strong> Россия, Череповец</p>
-                                <p>Создание и разработка сайтов под управлением CMS 1C-БИТРИКС.</p>
-                            </div>
-                        </div>
-
-                        <div class="timeline-item">
-                            <div class="timeline-marker"></div>
-                            <div class="timeline-content experience-card">
-                                <div class="timeline-period">Март 2015 — Апрель 2016</div>
-                                <h3>Фриланс</h3>
-                                <p><strong>📍</strong> Россия, Череповец</p>
-                                <p>Работа над различными проектами для клиентов, включая разработку сайтов на WordPress,
-                                    Opencart, создание лендингов и выполнение задач по веб-разработке.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="portfolio" class="wrapper style2 full-height-section section-offset">
-        <div class="container special">
-            <header class="section-header">
-                <h2>Примеры работ</h2>
-                <p>Проекты и инициативы: как рабочие, так и личные</p>
-            </header>
-            <div class="row portfolio-grid" id="portfolioGrid">
-                <!-- 1. PowBee CRM — сложный -->
-                <div class="col-4 col-12-mobile">
-                    <article class="portfolio-card">
-                        <div class="image-container image-contain">
-                            <a href="https://powbee.ru/" class="image featured" target="_blank">
-                                <img src="assets/images/projects/powbee/image.png" alt="PowBee CRM" loading="lazy"/>
-                            </a>
-                        </div>
-                        <header>
-                            <h3><a href="https://powbee.ru/" target="_blank">PowBee CRM</a></h3>
-                        </header>
-                        <p>Облачная CRM-экосистема для фармкомпаний — единая платформа с BI-аналитикой,
-                            омниканальным маркетингом, CLM-презентациями, управлением визитами
-                            и территорией, сбором согласий и ad hoc отчётностью.</p>
-                    </article>
-                </div>
-
-                <!-- 2. SSH Tunnel — средний -->
-                <div class="col-4 col-12-mobile">
-                    <article class="portfolio-card">
-                        <div class="image-container">
-                            <a href="https://github.com/RusGosuNagib/ssh-tunnel" class="image featured" target="_blank">
-                                <img src="assets/images/projects/ssh-tunnel/ssh-tunnel.png" alt="SSH Tunnel" loading="lazy"/>
-                            </a>
-                        </div>
-                        <header>
-                            <h3><a href="https://github.com/RusGosuNagib/ssh-tunnel" target="_blank">SSH Tunnel</a></h3>
-                        </header>
-                        <p>Нативное macOS-приложение для управления SSH-туннелями. Живёт в menu bar,
-                            подключается в один клик. Несколько конфигураций, быстрое переключение между серверами,
-                            статус подключения в верхней панели. Swift, AppKit, macOS 12+.</p>
-                    </article>
-                </div>
-
-                <!-- 3. Siemens XHQ — сложный -->
-                <div class="col-4 col-12-mobile">
-                    <article class="portfolio-card">
-                        <div class="image-container">
-                            <a href="https://www.siemens.com/en-us/products/xhq/" class="image featured" target="_blank">
-                                <img src="assets/images/projects/xhq/image.png" alt="Siemens XHQ Operations Intelligence" loading="lazy"/>
-                            </a>
-                        </div>
-                        <header>
-                            <h3><a href="https://www.siemens.com/en-us/products/xhq/" target="_blank">Siemens XHQ</a></h3>
-                        </header>
-                        <p>Клиентская часть XHQ Operations Intelligence — промышленной BI-платформы Siemens,
-                            которой пользуются 30%+ нефтеперерабатывающих заводов мира. Единый портал
-                            с real-time визуализацией, drill-down до уровня датчиков, сменные отчёты
-                            и batch-аналитика.</p>
-                    </article>
-                </div>
-
-                <!-- 4. Х*еБот — простой -->
-                <div class="col-4 col-12-mobile">
-                    <article class="portfolio-card">
-                        <div class="image-wrapper">
-                            <div class="blurred-container" data-url="https://github.com/RusGosuNagib/xuebot">
-                                <div class="blurred-image portfolio-img-zoom">
-                                    <img src="assets/images/projects/xuebot/xuebot-1.png" alt="Х*еБот" loading="lazy"/>
-                                </div>
-
-                                <div class="age-restriction">
-                                    Осторожно, мат!
-                                </div>
-
-                                <div class="github-icon">
-                                    <i class="icon brands fa-github"></i>
-                                </div>
-                            </div>
-
-                            <a href="https://github.com/RusGosuNagib/xuebot" class="github-link" target="_blank"></a>
-                        </div>
-
-                        <header>
-                            <h3><a href="https://github.com/RusGosuNagib/xuebot" target="_blank">Х*еБот</a></h3>
-                        </header>
-                        <p>Х*еБот — Telegram-бот, реализующий алгоритмы морфологической трансформации слов
-                            и генерации случайных ответов. Проект использует правила фонетического преобразования
-                            и подготовленный набор фраз.
-                            Создан для изучения возможностей API Telegram и ознакомления с python.
-                        </p>
-                    </article>
-                </div>
-
-                <!-- 5. Крипто-экосистема — сложный -->
-                <div class="col-4 col-12-mobile">
-                    <article class="portfolio-card">
-                        <div class="image-container">
-                            <a href="#" class="image featured">
-                                <img src="assets/images/projects/pand/image.png" alt="Крипто-экосистема" loading="lazy"/>
-                            </a>
-                        </div>
-                        <header>
-                            <h3><a href="#">Платформа для криптотрейдинга</a></h3>
-                        </header>
-                        <p>Веб-платформа криптовалютной экосистемы — личный кабинет, синхронизация портфелей
-                            с 40+ биржами, социальный трейдинг, новостная лента и аналитика.
-                            Лендинг, регистрация, мультиязычность. Yii2, Node.js.</p>
-                    </article>
-                </div>
-
-                <!-- 6. Фудтраки — простой -->
-                <div class="col-4 col-12-mobile">
-                    <article class="portfolio-card">
-                        <div class="image-container">
-                            <a href="https://www.edanakolesah.com/enk-8" class="image featured" target="_blank">
-                                <img src="assets/images/projects/edanakolesah/edanakolesah.png" alt="Онлайн-конфигуратор фудтраков" loading="lazy"/>
-                            </a>
-                        </div>
-                        <header>
-                            <h3><a href="https://www.edanakolesah.com/enk-8" target="_blank">Онлайн-конфигуратор фудтраков</a></h3>
-                        </header>
-                        <p>Full-stack разработка конфигуратора на Svelte и AdonisJS</p>
-                    </article>
-                </div>
-
-                <!-- 7. Крипто-шлюз MT5 — сложный -->
-                <div class="col-4 col-12-mobile">
-                    <article class="portfolio-card">
-                        <div class="image-container">
-                            <a href="#" class="image featured">
-                                <img src="assets/images/projects/mt5/image.png" alt="Крипто-шлюз для MetaTrader 5" loading="lazy"/>
-                            </a>
-                        </div>
-                        <header>
-                            <h3><a href="#">Крипто-шлюз для MetaTrader 5</a></h3>
-                        </header>
-                        <p>Шлюз для торговли криптовалютами через MetaTrader 5. Подключение к Binance, Kraken,
-                            KuCoin и другим биржам по API, поддержка торговых роботов на MQL
-                            и копи-трейдинга. C++, MT5 Gateway API.</p>
-                    </article>
-                </div>
-
-                <!-- 8. CPA сети — средний -->
-                <div class="col-4 col-12-mobile">
-                    <article class="portfolio-card">
-                        <div class="image-container">
-                            <a href="#" class="image featured">
-                                <img src="assets/images/projects/cpa/image.png" alt="CPA сети" loading="lazy"/>
-                            </a>
-                        </div>
-                        <header>
-                            <h3><a href="#">CPA сети</a></h3>
-                        </header>
-                        <p>Разработка товарных CPA-сетей — управление офферами, потоками трафика,
-                            PostBack-интеграции с трекерами, система выплат и реферальная программа.
-                            Yii2, CodeIgniter, JavaScript.</p>
-                    </article>
-                </div>
-
-                <!-- 9. Мобильное приложение — средний -->
-                <div class="col-4 col-12-mobile">
-                    <article class="portfolio-card">
-                        <div class="image-container">
-                            <a href="#" class="image featured">
-                                <img src="assets/images/projects/mt5app/image.png" alt="Мобильное приложение для крипто-аналитики" loading="lazy"/>
-                            </a>
-                        </div>
-                        <header>
-                            <h3><a href="#">Мобильное приложение для крипто-аналитики</a></h3>
-                        </header>
-                        <p>Аналитический сервис для трейдеров — мониторинг, управление и отслеживание
-                            прибыли/убытков криптопортфелей в одном месте. Подключение бирж по API,
-                            автоматическая статистика, история торгов. React Native, iOS/Android.</p>
-                    </article>
-                </div>
-            </div>
-            <div class="portfolio-toggle-wrap">
-                <a href="#" class="button portfolio-toggle" id="portfolioToggle">Показать больше</a>
-            </div>
-        </div>
-    </section>
-
-    <div id="footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <section id="contact" class="contact">
-                        <header class="footer-header">
-                            <p>Готов рассмотреть предложения о сотрудничестве и интересные проекты.</p>
-                        </header>
-                        <ul class="icons">
-                            <li><a href="mailto:gtWorobei@yandex.ru" class="icon solid fa-envelope"><span class="label">Email</span></a>
-                            </li>
-                            <li><a href="https://github.com/RusGosuNagib" class="icon brands fa-github"
-                                   target="_blank"><span class="label">GitHub</span></a></li>
-                            <li><a href="https://career.habr.com/roman-vorobiev" class="icon solid fa-briefcase"
-                                   target="_blank"><span class="label">Хабр Карьера</span></a></li>
-                        </ul>
-                    </section>
-                </div>
-            </div>
-        </div>
+      </div>
     </div>
+  </section>
 
-</div>
+</main>
 
-<script src="assets/js/jquery.min.js"></script>
-<script src="assets/js/util.js"></script>
-<script src="assets/js/custom.js"></script>
+<footer class="footer">
+  <div class="shell footer__inner">
+    <span>© <span id="year">2026</span> <span class="ru">Роман Воробьев</span><span class="en">Roman Vorobiev</span></span>
+    <span class="mono"><span class="ru">Череповец, Россия · HTML, CSS, JS — без конструкторов</span><span class="en">Cherepovets, Russia · hand-coded HTML, CSS, JS</span></span>
+  </div>
+</footer>
 
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>
