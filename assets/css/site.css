@@ -203,10 +203,28 @@ html[data-lang='en'] .ru { display: none !important; }
   transition: transform 0.25s var(--ease), background 0.25s, color 0.25s, filter 0.25s;
 }
 .btn > * { position: relative; z-index: 2; }
+.btn > .btn__trace {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.btn__trace polygon {
+  fill: none;
+  stroke: rgba(20, 13, 2, 0.7);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 2;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 0.65s cubic-bezier(0.3, 0, 0.2, 1);
+}
+.btn--primary:hover .btn__trace polygon { stroke-dashoffset: -100; }
 .btn svg { width: 16px; height: 16px; flex: none; }
 .btn:hover { transform: translateY(-2px); background: rgba(255, 255, 255, 0.07); }
 .btn--primary {
-  --clip: polygon(13px 0, 100% 0, calc(100% - 13px) 100%, 0 100%);
+  --clip: polygon(7% 0, 100% 0, 93% 100%, 0 100%);
   --btn-bg: var(--accent);
   background: var(--accent);
   color: var(--accent-ink);
@@ -727,7 +745,7 @@ body.nav-open .burger span:nth-child(2) { transform: translateY(-4px) rotate(-45
   gap: 1.1rem;
 }
 .card {
-  --clip: var(--clip-md);
+  --clip: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%);
   position: relative;
   display: flex;
   flex-direction: column;
@@ -735,9 +753,6 @@ body.nav-open .burger span:nth-child(2) { transform: translateY(-4px) rotate(-45
   clip-path: var(--clip);
   overflow: hidden;
   transition: transform 0.35s var(--ease), background 0.35s, filter 0.35s;
-}
-.card:nth-child(even) {
-  --clip: polygon(0 0, calc(100% - var(--cut-md)) 0, 100% var(--cut-md), 100% 100%, var(--cut-md) 100%, 0 calc(100% - var(--cut-md)));
 }
 .card:hover {
   transform: translateY(-5px);
@@ -770,6 +785,31 @@ body.nav-open .burger span:nth-child(2) { transform: translateY(-4px) rotate(-45
 }
 .card:hover::after,
 .card:focus-within::after { opacity: 0.4; }
+.card__bar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.62rem 0.95rem 0.58rem 0.85rem;
+  background: rgba(255, 255, 255, 0.045);
+}
+.card__bar::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex: none;
+  background: var(--accent);
+  box-shadow: 0 0 8px rgba(var(--accent-rgb), 0.6);
+}
+.card__stripes {
+  width: 46px;
+  height: 11px;
+  margin-left: auto;
+  flex: none;
+  opacity: 0.7;
+  background-image:
+    repeating-linear-gradient(90deg, rgba(var(--accent-rgb), 0.95) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(var(--accent-rgb), 0.5) 0 2px, transparent 2px 9px);
+}
 .card__media {
   position: relative;
   display: block;
@@ -827,9 +867,18 @@ body.nav-open .burger span:nth-child(2) { transform: translateY(-4px) rotate(-45
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 1.3rem 1.35rem 1.4rem;
+  padding: 1.1rem 1.25rem 1.3rem;
 }
-.card__title { font-size: 1.04rem; font-weight: 700; letter-spacing: -0.015em; }
+.card__title {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .card__title a:hover { color: var(--accent); }
 .card__desc {
   margin-top: 0.55rem;
@@ -875,13 +924,10 @@ html.js .projects__more { display: flex; }
   gap: 1rem;
 }
 .skill-group {
-  --clip: var(--clip-md);
+  --clip: polygon(0 0, 100% 0, 100% calc(100% - 18px), calc(100% - 18px) 100%, 0 100%);
   padding: 1.5rem 1.45rem;
   background: rgba(255, 255, 255, 0.022);
   clip-path: var(--clip);
-}
-.skill-group:nth-child(even) {
-  --clip: polygon(0 0, calc(100% - var(--cut-md)) 0, 100% var(--cut-md), 100% 100%, var(--cut-md) 100%, 0 calc(100% - var(--cut-md)));
 }
 .skill-group h3 {
   font-family: var(--mono);
@@ -1127,6 +1173,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
   .reveal { opacity: 1; transform: none; }
   html.js .reveal { opacity: 1; transform: none; transition: none; }
   .ticker__track { animation: none; }
+  .btn__trace polygon { transition: none; }
 }
 
 @media print {
