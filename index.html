@@ -43,7 +43,7 @@
 
   <link rel="preload" href="assets/fonts/manrope-400-800-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/manrope-400-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css?v=8">
+  <link rel="stylesheet" href="assets/css/site.css?v=11">
 
   <script type="application/ld+json">
   {
@@ -87,9 +87,12 @@
         <button type="button" data-lang-set="ru" aria-pressed="true">RU</button>
         <button type="button" data-lang-set="en" aria-pressed="false">EN</button>
       </div>
-      <a class="btn btn--primary btn--sm" href="mailto:gtWorobei@yandex.ru?subject=Hello">
-        <span class="ru">Написать</span><span class="en">Get in touch</span>
-      <svg class="btn__trace" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polygon pathLength="100" points="7.9,3.3 99.1,3.3 92.1,96.7 0.9,96.7" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/></svg></a>
+      <span class="btn-wave">
+        <svg class="btn__orbit" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polygon pathLength="100" points="9,1 91,1 99.4,50 91,99 9,99 0.6,50" fill="none" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg>
+        <a class="btn btn--primary btn--sm" href="mailto:gtWorobei@yandex.ru?subject=Hello">
+          <span class="ru">Написать</span><span class="en">Get in touch</span>
+        </a>
+      </span>
       <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню">
         <span></span><span></span>
       </button>
@@ -129,10 +132,13 @@
       </p>
 
       <div class="hero__cta">
-        <a class="btn btn--primary" href="mailto:gtWorobei@yandex.ru?subject=Hello">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
-          <span class="ru">Написать мне</span><span class="en">Email me</span>
-        <svg class="btn__trace" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polygon pathLength="100" points="7.9,3.3 99.1,3.3 92.1,96.7 0.9,96.7" fill="none" stroke-width="1" vector-effect="non-scaling-stroke"/></svg></a>
+        <span class="btn-wave">
+          <svg class="btn__orbit" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polygon pathLength="100" points="9,1 91,1 99.4,50 91,99 9,99 0.6,50" fill="none" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg>
+          <a class="btn btn--primary" href="mailto:gtWorobei@yandex.ru?subject=Hello">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+            <span class="ru">Написать мне</span><span class="en">Email me</span>
+          </a>
+        </span>
         <a class="btn btn--ghost" href="assets/resume-roman-vorobiev.docx" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
           <span class="ru">Резюме</span><span class="en">Résumé</span>
