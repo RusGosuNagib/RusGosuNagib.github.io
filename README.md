@@ -14,7 +14,6 @@
 | `assets/js/site.js` | Меню, переключатель языка, анимации, копирование почты |
 | `assets/fonts/` | Локальные шрифты (Manrope, Unbounded, JetBrains Mono) |
 | `assets/img/projects/` | Скриншоты проектов в WebP |
-| `assets/resume-roman-vorobiev.docx` | Резюме для скачивания |
 
 ## Локальный запуск
 
