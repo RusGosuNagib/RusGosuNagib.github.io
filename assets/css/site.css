@@ -206,6 +206,7 @@ html[data-lang='en'] .ru { display: none !important; }
 .btn svg { width: 16px; height: 16px; flex: none; }
 .btn:hover { transform: translateY(-2px); background: rgba(255, 255, 255, 0.07); }
 .btn--primary {
+  --clip: polygon(13px 0, 100% 0, calc(100% - 13px) 100%, 0 100%);
   --btn-bg: var(--accent);
   background: var(--accent);
   color: var(--accent-ink);
@@ -214,7 +215,10 @@ html[data-lang='en'] .ru { display: none !important; }
   background: #ffc963;
   filter: drop-shadow(0 0 14px rgba(var(--accent-rgb), 0.35));
 }
-.btn--ghost { background: rgba(255, 255, 255, 0.03); }
+.btn--ghost {
+  --clip: polygon(0 0, 100% 0, 100% calc(100% - 11px), calc(100% - 11px) 100%, 0 100%);
+  background: rgba(255, 255, 255, 0.03);
+}
 .btn--sm { padding: 0.66rem 1.05rem; font-size: 0.85rem; }
 .btn--sm svg { width: 14px; height: 14px; }
 
@@ -335,15 +339,12 @@ html[data-lang='en'] .ru { display: none !important; }
 .topbar__actions { display: flex; align-items: center; gap: 0.6rem; flex: none; }
 
 .lang {
-  --clip: var(--clip-chip);
   display: inline-flex;
   padding: 3px;
   background: rgba(255, 255, 255, 0.03);
-  clip-path: var(--clip);
 }
 .lang button {
   padding: 0.24rem 0.55rem;
-  clip-path: var(--clip-chip);
   font-family: var(--mono);
   font-size: 0.7rem;
   letter-spacing: 0.06em;
@@ -351,7 +352,7 @@ html[data-lang='en'] .ru { display: none !important; }
   transition: background 0.2s, color 0.2s;
 }
 .lang button:hover { color: var(--text); }
-.lang button[aria-pressed='true'] { background: var(--text); color: var(--bg); }
+.lang button[aria-pressed='true'] { background: var(--accent); color: var(--accent-ink); }
 
 .burger {
   --clip: var(--clip-sm);
@@ -735,6 +736,9 @@ body.nav-open .burger span:nth-child(2) { transform: translateY(-4px) rotate(-45
   overflow: hidden;
   transition: transform 0.35s var(--ease), background 0.35s, filter 0.35s;
 }
+.card:nth-child(even) {
+  --clip: polygon(0 0, calc(100% - var(--cut-md)) 0, 100% var(--cut-md), 100% 100%, var(--cut-md) 100%, 0 calc(100% - var(--cut-md)));
+}
 .card:hover {
   transform: translateY(-5px);
   filter: drop-shadow(0 18px 26px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 12px rgba(var(--accent-rgb), 0.14));
@@ -746,6 +750,26 @@ body.nav-open .burger span:nth-child(2) { transform: translateY(-4px) rotate(-45
     rgba(var(--accent-rgb), 0.2) 70%,
     rgba(var(--accent-rgb), 0.75));
 }
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  z-index: 4;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s var(--ease);
+  background:
+    linear-gradient(var(--accent), var(--accent)) left top / 12px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) left top / 1px 12px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) right top / 12px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) right top / 1px 12px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) left bottom / 12px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) left bottom / 1px 12px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) right bottom / 12px 1px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) right bottom / 1px 12px no-repeat;
+}
+.card:hover::after,
+.card:focus-within::after { opacity: 0.4; }
 .card__media {
   position: relative;
   display: block;
@@ -856,6 +880,9 @@ html.js .projects__more { display: flex; }
   background: rgba(255, 255, 255, 0.022);
   clip-path: var(--clip);
 }
+.skill-group:nth-child(even) {
+  --clip: polygon(0 0, calc(100% - var(--cut-md)) 0, 100% var(--cut-md), 100% 100%, var(--cut-md) 100%, 0 calc(100% - var(--cut-md)));
+}
 .skill-group h3 {
   font-family: var(--mono);
   font-size: 0.7rem;
@@ -956,7 +983,7 @@ html.js .projects__more { display: flex; }
 }
 .contact__mail:hover { color: var(--accent); background-image: linear-gradient(90deg, var(--accent), rgba(255, 59, 92, 0.65)); }
 .copy {
-  --clip: var(--clip-chip);
+  --clip: polygon(0 0, calc(100% - 7px) 0, 100% 7px, 100% 100%, 0 100%);
   font-family: var(--mono);
   font-size: 0.68rem;
   letter-spacing: 0.06em;
@@ -976,14 +1003,16 @@ html.js .projects__more { display: flex; }
   margin-top: 2.2rem;
 }
 .social a {
-  --clip: var(--clip-sm);
+  --clip: polygon(0 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%);
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.65rem 0.95rem;
+  padding: 0.65rem 0.95rem 0.65rem 1.05rem;
   font-size: 0.86rem;
   color: var(--muted);
-  background: rgba(255, 255, 255, 0.03);
+  background:
+    linear-gradient(90deg, rgba(var(--accent-rgb), 0.85) 0 2px, transparent 2px),
+    rgba(255, 255, 255, 0.03);
   clip-path: var(--clip);
   transition: color 0.2s, transform 0.25s var(--ease), background 0.2s;
 }
