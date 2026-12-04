@@ -229,8 +229,8 @@ html[data-lang='en'] .ru { display: none !important; }
   fill: none;
   stroke: rgba(var(--accent-rgb), 0.85);
   stroke-width: 3.5;
-  stroke-dasharray: 6 44;
-  stroke-dashoffset: 0;
+  stroke-dasharray: 7 100;
+  stroke-dashoffset: -1;
   transition: stroke-dashoffset 0.7s cubic-bezier(0.3, 0, 0.2, 1);
 }
 .btn-wave:hover .btn__orbit polygon { stroke-dashoffset: -100; }
