@@ -103,6 +103,7 @@
     if (save) {
       try { localStorage.setItem(LANG_KEY, lang); } catch (err) { /* приватный режим */ }
     }
+
   };
 
   $$('[data-lang-set]').forEach((btn) => {
@@ -110,6 +111,7 @@
   });
 
   setLang(root.dataset.lang === 'en' ? 'en' : 'ru', false);
+
 
   /* ---------- Появление блоков ---------- */
   const revealEls = $$('.reveal');
