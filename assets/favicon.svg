@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RV">
-  <rect width="64" height="64" rx="14" fill="#06070c"/>
-  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#40e3ff" stroke-opacity="0.55"/>
-  <text x="31" y="34" fill="#40e3ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+  <rect width="64" height="64" rx="14" fill="#0a0908"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#ffb42e" stroke-opacity="0.6"/>
+  <text x="31" y="34" fill="#ffb42e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
         font-size="24" font-weight="700" letter-spacing="-1" text-anchor="middle"
         dominant-baseline="central">RV</text>
-  <circle cx="52" cy="50" r="3" fill="#ff3d7f"/>
+  <circle cx="52" cy="50" r="3" fill="#ff3b5c"/>
 </svg>
